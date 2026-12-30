@@ -1,0 +1,176 @@
+export type GalleryCategory = "All" | "Interiors" | "Coffee & Drinks" | "Plates & Bakes";
+
+export interface GalleryItem {
+  id: string;
+  src: string;
+  alt: string;
+  title: string;
+  caption: string;
+  category: Exclude<GalleryCategory, "All">;
+  sourceType: "verified" | "studio";
+  sourceLabel: string;
+  aspect: "landscape" | "portrait";
+  spanClass?: string;
+}
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: "logo-bar",
+    src: "/images/verified/ambience-logo-bar.jpg",
+    alt: "The Melbourne Roastery round dark wooden emblem mounted on the raw concrete espresso bar with exposed terracotta brick wall",
+    title: "The Concrete Bar & Emblem",
+    caption:
+      "The circular dark wood emblem rests against raw honed concrete, framed by warm kiln-brick shelving, printed menu boards, and the sunlit teak dining room beyond.",
+    category: "Interiors",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (Swiggy Dineout)",
+    aspect: "landscape",
+    spanClass: "md:col-span-2",
+  },
+  {
+    id: "rattan-windows",
+    src: "/images/verified/ambience-rattan-windows.jpg",
+    alt: "Sunlit teak dining table with woven cane chairs framed by tall wooden windows and sculptural driftwood centerpiece",
+    title: "Driftwood & Cane Table",
+    caption:
+      "Honey-teak and woven cane seating gathered beside three tall double-casement windows looking onto Sector 2 greenery, anchored by the sculptural driftwood installation.",
+    category: "Interiors",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (District)",
+    aspect: "landscape",
+  },
+  {
+    id: "food-pasta",
+    src: "/images/verified/food-pasta-window.webp",
+    alt: "Creamy pink sauce penne pasta with fresh herbs and crisp garlic toast in diagonal window sunlight",
+    title: "Pink Sauce Penne in Morning Light",
+    caption: "Served in matte speckled stoneware alongside golden garlic bread on a sunlit terrazzo sill.",
+    category: "Plates & Bakes",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (District)",
+    aspect: "portrait",
+  },
+  {
+    id: "evening-bar",
+    src: "/images/verified/ambience-evening-bar.jpg",
+    alt: "Evening view of The Melbourne Roastery showing concrete pour-over island with three ceramic V60 drippers, brass vitrine, vintage trunk table and bookshelves",
+    title: "After Dusk at the Pour-Over Island",
+    caption:
+      "Three ceramic V60 drippers, retail coffee bags, and the brass-and-glass pastry vitrine sit calmly under matte black track lights as the room transitions into evening.",
+    category: "Interiors",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (Swiggy Dineout)",
+    aspect: "landscape",
+    spanClass: "md:col-span-2",
+  },
+  {
+    id: "food-mediterranean",
+    src: "/images/verified/food-mediterranean-plate.webp",
+    alt: "Mediterranean Breakfast Plate with hummus, poached and boiled eggs, roasted tomato, olives and herb toast beside hammered brass vessel",
+    title: "Mediterranean Breakfast Plate",
+    caption: "Silky hummus, poached & boiled eggs, roasted tomato, olives, sautéed greens, and herb toast.",
+    category: "Plates & Bakes",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (District)",
+    aspect: "portrait",
+  },
+  {
+    id: "food-founders-board",
+    src: "/images/verified/food-founders-board.jpg",
+    alt: "The Founders Breakfast Board served on a walnut paddle with eggs, sausages, hash brown, toast, coffee, tea and juice",
+    title: "Founders Breakfast Board",
+    caption: "Our signature all-day board plated on dark wood with speckled ceramic lattes, amber tea, and juice.",
+    category: "Plates & Bakes",
+    sourceType: "verified",
+    sourceLabel: "Verified editorial photo (Indulge Express / Pritam Sarkar)",
+    aspect: "landscape",
+  },
+  {
+    id: "food-latte",
+    src: "/images/verified/food-latte-sunlight.jpg",
+    alt: "Hot ceramic cup of espresso latte art resting in warm golden sunlight on a honey-teak café table",
+    title: "Sunlight on Espresso",
+    caption: "Velvety microfoam poured fresh onto warm teak tables during the late-morning rush.",
+    category: "Coffee & Drinks",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (Swiggy Dineout)",
+    aspect: "landscape",
+  },
+  {
+    id: "food-mango-croissant",
+    src: "/images/verified/food-mango-croissant.webp",
+    alt: "Golden flaky butter croissant topped with whipped cream, fresh diced mango and mint leaf",
+    title: "Seasonal Mango & Cream Croissant",
+    caption: "Flaky butter pastry from the in-house baking station, finished with fresh mango and whipped cream.",
+    category: "Plates & Bakes",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (District)",
+    aspect: "portrait",
+  },
+  {
+    id: "drink-spritz",
+    src: "/images/verified/drink-iced-spritz.webp",
+    alt: "Chilled amber iced refresher in a stemmed glass with coconut-rimmed swirl against lush green foliage",
+    title: "Citrus Refresher",
+    caption: "Chilled house cooler garnished with a delicate rim against Salt Lake garden light.",
+    category: "Coffee & Drinks",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (District)",
+    aspect: "portrait",
+  },
+  {
+    id: "evening-nook",
+    src: "/images/verified/ambience-evening-nook.jpg",
+    alt: "Quiet evening dining corner with honey-teak wooden tables, casement windows and view to the espresso machine",
+    title: "Quiet Teak Seating",
+    caption: "Uncluttered two- and four-top tables spaced generously for solo laptop work or slow conversations.",
+    category: "Interiors",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (Swiggy Dineout)",
+    aspect: "landscape",
+  },
+  {
+    id: "club-sandwich",
+    src: "/images/verified/food-club-sandwich.jpg",
+    alt: "Grilled cottage cheese club sandwich quarters served on matte black slate with house dip and crisps",
+    title: "Grilled Cottage Cheese Club",
+    caption: "Layered toasted brown bread quarters with spiced dip and crisp potato chips.",
+    category: "Plates & Bakes",
+    sourceType: "verified",
+    sourceLabel: "Verified listing photo (Swiggy)",
+    aspect: "portrait",
+  },
+  {
+    id: "studio-nolen-gur",
+    src: "/images/studio/nolen-gur-espresso.jpg",
+    alt: "Studio visual of iced Nolen Gur espresso fizz layered with amber jaggery syrup and orange twist",
+    title: "Nolen Gur Espresso Fizz",
+    caption: "Menu highlight — cold brew, palm jaggery reduction, soda, and sea salt (studio representation).",
+    category: "Coffee & Drinks",
+    sourceType: "studio",
+    sourceLabel: "Editorial studio visual (not a customer photo)",
+    aspect: "landscape",
+  },
+  {
+    id: "studio-matcha",
+    src: "/images/studio/strawberry-matcha.jpg",
+    alt: "Studio visual of layered iced strawberry matcha latte on raw honed concrete",
+    title: "Strawberry Matcha",
+    caption: "Menu highlight — ruby strawberry purée, chilled milk, and green matcha (studio representation).",
+    category: "Coffee & Drinks",
+    sourceType: "studio",
+    sourceLabel: "Editorial studio visual (not a customer photo)",
+    aspect: "landscape",
+  },
+  {
+    id: "studio-custard",
+    src: "/images/studio/caramel-custard.jpg",
+    alt: "Studio visual of homemade caramel custard on speckled cream plate with liquid toffee",
+    title: "Sreyoshi’s Caramel Custard",
+    caption: "Menu highlight — the founder’s nostalgic home-recipe custard (studio representation).",
+    category: "Plates & Bakes",
+    sourceType: "studio",
+    sourceLabel: "Editorial studio visual (not a customer photo)",
+    aspect: "landscape",
+  },
+];
