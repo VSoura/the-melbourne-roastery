@@ -11,29 +11,6 @@ export const metadata: Metadata = {
     "The story behind The Melbourne Roastery in Salt Lake, Kolkata — founded by Sreyoshi Pal around mindful brewing, honest food, and warm minimalist interiors.",
 };
 
-const MATERIAL_PALETTE = [
-  {
-    name: "Chalk Plaster Walls",
-    hex: "#F4EFE6",
-    note: "Calm off-white limewash surfaces that catch soft Sector 2 daylight without visual noise.",
-  },
-  {
-    name: "Raw Honed Concrete",
-    hex: "#8B8378",
-    note: "The monolithic pour-over island and mottled terrazzo floor anchoring the bar.",
-  },
-  {
-    name: "Warm Honey Teak",
-    hex: "#9A6335",
-    note: "Solid wooden tables, double-casement windows, live-edge bench and bookshelves.",
-  },
-  {
-    name: "Kiln Terracotta Brick",
-    hex: "#A65134",
-    note: "Exposed warm brick behind the espresso machine and daily bake counter.",
-  },
-];
-
 export default function AboutPage() {
   return (
     <div className="pt-20">
@@ -117,43 +94,20 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Interior Materiality Showcase */}
-      <section className="surface-concrete border-y border-concrete-light py-20 lg:py-28">
+      {/* Interior Photo Trio */}
+      <section className="surface-concrete border-y border-concrete-light py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-terracotta">
-                Architecture &amp; Palette
+                Inside AK-30
               </p>
               <h2 className="mt-2 font-display text-3xl font-normal tracking-[-0.02em] text-espresso-ink sm:text-5xl">
-                Designed around honest materials.
+                A look inside the café.
               </h2>
             </div>
             <CoffeeBranchMotif className="w-28 text-charcoal/25" />
           </Reveal>
-
-          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {MATERIAL_PALETTE.map((mat, i) => (
-              <Reveal key={mat.name} delay={i * 0.06}>
-                <div className="h-full border border-concrete-light bg-linen">
-                  <div
-                    className="h-28 w-full border-b border-concrete-light/60"
-                    style={{ backgroundColor: mat.hex }}
-                    aria-hidden="true"
-                  />
-                  <div className="p-5">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-ink">
-                      {mat.hex}
-                    </p>
-                    <h3 className="mt-1 font-display text-xl font-medium text-espresso-ink">
-                      {mat.name}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-muted-ink">{mat.note}</p>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
 
           {/* Photo trio */}
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
